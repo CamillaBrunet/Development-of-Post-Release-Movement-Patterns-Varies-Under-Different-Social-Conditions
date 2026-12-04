@@ -23,3 +23,6 @@ Run the scripts in the following order.
 
 1. data_preparation_movement_indices_feeding.R: from the annotated GPS data and the feeding events, calculates the four metrics per individual and day, the daily environmental means, and the days since release. It writes the dataset used by the models.
 2. Script_Models_GVulture_BehavioralMetrics.R: fits one model per behavioural metric, checks the models (posterior predictive checks, LOO), produces the figures, and compares the groups.
+
+
+[![DOI](https://zenodo.org/badge/github/1462722209.svg)](https://doi.org/10.5281/zenodo.24746516)
